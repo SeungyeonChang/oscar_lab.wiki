@@ -2,7 +2,7 @@
 ### Created on Feb 9, 2024. By Seungyeon Chang.
 
 # 1. You need to download Node.
-<a href ="https://nodejs.org/en/" target="_blank">https://nodejs.org/en/</a> Here is the link where you can download Node.
+<a href ="https://nodejs.org/en/" target="_blank">link</a> Here is the link where you can download Node.
 
 ![image](https://github.com/SeungyeonChang/oscar_lab/assets/142539186/77797cb1-99ac-475f-9326-f312617f1f12)
 
